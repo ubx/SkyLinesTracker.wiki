@@ -5,7 +5,7 @@ Features:
    * Configure Live Tracking interval
    * Enable auto start tracking on phone boot complete
    * Enable configuration through receiving SMS
-     * SMS syntax: SLT *key*=*value* *key*=*value* ...
+     * SMS syntax (case-insensitive): SLT *key*=*value* *key*=*value* ...
      * Keys:
        * KEY: Live Tracking key, value: hex string 
        * INT: Live Tracking interval, value: seconds
