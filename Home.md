@@ -3,6 +3,7 @@ Features:
    * SkyLines Live Tracking
    * Configure Live Tracking key
    * Configure Live Tracking interval
+   * Run in background
    * Enable auto start tracking on phone boot complete
    * Enable configuration through receiving SMS
      * SMS syntax (case-insensitive): SLT *key*=*value* *key*=*value* ...
