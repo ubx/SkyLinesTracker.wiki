@@ -1,8 +1,8 @@
 Features:
 
    * SkyLines Live Tracking
-   * Configure Live Tracking key
-   * Configure Live Tracking interval
+   * Configure Tracking key
+   * Configure Tracking interval
    * Run as background service
    * Enable auto start tracking on phone boot complete
    * Enable configuration through receiving SMS
