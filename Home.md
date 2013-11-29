@@ -1,5 +1,4 @@
 Features
-
    * SkyLines Live Tracking
    * Configure Tracking key
    * Configure Tracking interval
