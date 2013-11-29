@@ -1,4 +1,4 @@
-Features:
+Features
 
    * SkyLines Live Tracking
    * Configure Tracking key
@@ -14,3 +14,12 @@ Features:
        * SMS: Enable configuration through receiving SMS, value: ON|OFF
        * LIVE: Start or stop live tracking, value: ON|OFF  
      * Examlpe: "SLT Key=123456 INT=10"
+
+
+Usage
+   * Live Tracking checkbook: switch tracking on/off  
+   * **Exit** button: Stop tracking
+   * **Home** button: Returns to the main screen, if the tracker is on it still runs.
+   * **Menu** button: Exit -> stops tracking, About -> displays info, Settings-> for changing settings
+   
+
