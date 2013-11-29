@@ -17,8 +17,8 @@ Features
 
 Usage
    * Live Tracking checkbook: switch tracking on/off. Display status (Waiting, GPS position ...) 
-   * **Exit** button: Stop tracking
-   * **Home** button: Returns to the main screen, if the tracker is on it still runs.
-   * **Menu** button: Exit -> stops tracking, About -> displays info, Settings-> for changing settings
+   * **Return** button: Returns to the previous screen, if the tracker is switched on, it runs in background .
+   * **Home** button: Returns to the main screen, if the tracker is switched on, it runs in background.
+   * **Menu** button: _Exit_ -> _Stops_ tracking, _About_ -> displays info, _Settings_-> change settings
    
 
