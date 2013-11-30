@@ -16,7 +16,7 @@ Features
 
 
 Usage
-   * **Main Screen** Live Tracking check book: switch tracking on/off. Display status (Waiting, GPS position ...) 
+   * **Main Screen:** Live Tracking check book, switch tracking on/off. Display status (Waiting, GPS position ...) 
    * **Return** button: Returns to the previous screen, if the tracker is switched on, it runs in background .
    * **Home** button: Returns to the main screen, if the tracker is switched on, it runs in background.
    * **Menu** button: **Exit** -> Stops tracking, **About** -> displays info, **Settings** -> change settings
