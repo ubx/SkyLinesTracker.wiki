@@ -12,7 +12,7 @@ Features
        * AUTO: Enable auto start tracking on phone boot complete, value: ON|OFF
        * SMS: Enable configuration through receiving SMS, value: ON|OFF
        * LIVE: Start or stop live tracking, value: ON|OFF  
-     * Examlpe: "SLT Key=123456 INT=10"
+     * Example: "SLT Key=123456 INT=10"
 
 
 Usage
