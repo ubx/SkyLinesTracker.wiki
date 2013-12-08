@@ -22,5 +22,10 @@ Usage
    * **Return** button: Returns to the previous screen, if the tracker is switched on, it runs in background .
    * **Home** button: Returns to the main screen, if the tracker is switched on, it runs in background.
    * **Menu** button: **Exit** -> Stops tracking, **About** -> displays info, **Settings** -> change settings
+
+Restrictions
+   * GPS must be switched on
+   * The phone must have an internet connection
+   * **Tracking interval** and **Tracking key** changes will take effect when you restart the tracker (switch tracking off/on)
    
 
