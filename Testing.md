@@ -6,5 +6,6 @@ A test server is available here: [Skylines Test Server](https://github.com/ubx/U
 
 Tested with following OS-versions and devices:   
 * Android 2.3.5, HTC Explorer A310e   
-* CM 10.2, HTC Explorer A310e    
+* CM 10.2, HTC Explorer A310e
+* CM 11 Beta 3, HTC Explorer A310e
 * Android 4.1, 4.3, Samsung S3 GT-I9300    
