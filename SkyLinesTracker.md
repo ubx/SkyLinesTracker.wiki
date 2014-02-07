@@ -24,7 +24,7 @@ Usage
    * **Menu** button: **Exit** -> Stops tracking, **About** -> displays info, **Settings** -> change settings
 
 Restrictions
-   * GPS must be switched on if _auto start tracking on phone boot complete_ is enabled
+   * GPS should be switched on if _auto start tracking on phone boot complete_ is enabled
    * The phone must have an internet connection
    * **Tracking interval** and **Tracking key** changes will take effect when you restart the tracker (switch tracking off/on)
    
