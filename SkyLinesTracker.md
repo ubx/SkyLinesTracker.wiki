@@ -15,7 +15,9 @@ Features
        * SMS: Enable configuration through receiving SMS, value: ON|OFF
        * LIVE: Start or stop live tracking, value: ON|OFF  
      * Example: "SLT Key=123456 INT=10"
-
+   * Select server address resolution mode
+     * DNS: the default, use domain name server address resolution
+     * fix: use the fix server ip address 95.128.34.172. Use this for special cases where you don't want to use DNS
 
 Usage
    * **Main Screen:** Live Tracking check book, switch tracking on/off. Display status (Waiting, GPS position ...) 
