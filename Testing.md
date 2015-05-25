@@ -8,4 +8,5 @@ Tested with following OS-versions and devices:
 * Android 2.3.5, HTC Explorer A310e   
 * CM 10.2, HTC Explorer A310e
 * CM 11 Beta 4, HTC Explorer A310e
-* Android 4.1, 4.3, Samsung S3 GT-I9300    
+* Android 4.1, 4.3, Samsung S3 GT-I9300
+* Android 4.4.2, Wiko Goa 
