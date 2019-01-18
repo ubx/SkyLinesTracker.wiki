@@ -6,15 +6,6 @@ Features
    * Configure Tracking interval
    * Run as background service
    * Enable auto start tracking on phone boot complete
-   * Enable configuration through receiving SMS
-     * SMS syntax (case-insensitive): SLT *key*=*value* *key*=*value* ...
-     * Keys:
-       * KEY: Live Tracking key, value: hex string 
-       * INT: Live Tracking interval, value: seconds
-       * AUTO: Enable auto start tracking on phone boot complete, value: ON|OFF
-       * SMS: Enable configuration through receiving SMS, value: ON|OFF
-       * LIVE: Start or stop live tracking, value: ON|OFF  
-     * Example: "SLT Key=123456 INT=10"
    * Select server address resolution mode
      * DNS: the default, use domain name server address resolution
      * fix: use the fix server ip address 95.128.34.172. Use this for special cases where you don't want to use DNS
