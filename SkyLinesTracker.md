@@ -6,9 +6,6 @@ Features
    * Configure Tracking interval
    * Run as background service
    * Enable auto start tracking on phone boot complete
-   * Select server address resolution mode
-     * DNS: the default, use domain name server address resolution
-     * fix: use the fix server ip address 95.128.34.172. Use this for special cases where you don't want to use DNS
 
 Usage
    * **Main Screen:** Live Tracking check book, switch tracking on/off. Display status (Waiting, GPS position ...) 
